@@ -1,0 +1,29 @@
+{
+  "slug": "fiscalguard-auditor-de-ncm-cest-e-cfop-em-te",
+  "name": "FiscalGuard: Auditor de NCM/CEST e CFOP em Tempo Real",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Compliance Fiscal e Automação de NF-e",
+  "pitch_summary": "Automatiza a auditoria preventiva de tributação cruzando o NCM/CEST do produto com a UF de destino e o regime tributário da empresa, bloqueando a emissão de NF-e com CFOP incorreto ou alíquota de ICMS desatualizada.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "validate_fiscal_compliance",
+    "sync_tax_rule_updates",
+    "block_invalid_nfe_emission"
+  ],
+  "sample_payload": {
+    "product_id": "12345678",
+    "ncm_code": "8517.12.31",
+    "destination_uf": "SP",
+    "origin_uf": "SC",
+    "is_st_applicable": true,
+    "company_regime": "simples_nacional",
+    "cfop_suggested": "5102"
+  },
+  "scopes": [
+    "produtos.read",
+    "notas_fiscais.read",
+    "notas_fiscais.write",
+    "contatos.read"
+  ],
+  "payment_url": "https://buy.stripe.com/fZu28teExf4C2pS5bZ9MY0y"
+}
